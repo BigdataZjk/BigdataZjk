@@ -16,7 +16,7 @@
 
 <picture><source media="(max-width: 760px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/weekly-activity-mobile-dark-still.svg"><source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="./assets/weekly-activity-mobile-light-still.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/weekly-activity-dark-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/weekly-activity-light-still.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/weekly-activity-mobile-dark.svg"><source media="(max-width: 760px)" srcset="./assets/weekly-activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/weekly-activity-dark.svg"><img src="./assets/weekly-activity-light.svg" alt="近 12 周每周贡献：2026-09-13 1 次；2026-09-20 2 次；2026-09-27 6 次；2026-10-04 10 次；2026-10-11 24 次；2026-10-18 4 次；2026-10-25 3 次；2026-11-01 4 次；2026-11-08 0 次；2026-11-15 24 次；2026-11-22 41 次；2026-11-29 0 次" width="900"></picture>
 
-<sub>截至 2026-12-01 · <a href="https://github.com/users/BigdataZjk/contributions">GitHub 公开贡献日历</a> · <a href="./assets/identity-arcade-dark-still.svg">静态横幅</a> · <a href="./assets/pacman-dark-still.svg">静态贡献图</a></sub>
+<sub>截至 2026-12-02 · <a href="https://github.com/users/BigdataZjk/contributions">GitHub 公开贡献日历</a> · <a href="./assets/identity-arcade-dark-still.svg">静态横幅</a> · <a href="./assets/pacman-dark-still.svg">静态贡献图</a></sub>
 
 ## 精选项目
 
@@ -50,7 +50,7 @@
 
 ## 博客文章
 
-<ul><li><a href="https://blog.zhangjinke.com:11443/121.html">Spark SQL高阶函数（数组&amp;Map）</a></li><li><a href="https://blog.zhangjinke.com:11443/115.html">宝宝记奶APP</a></li><li><a href="https://blog.zhangjinke.com:11443/112.html">Docker部署Windows</a></li></ul>
+<ul><li><a href="https://blog.zhangjinke.com:11443/185.html">macOS 指定代理启动 Antigravity：命令行与原生启动器封装</a></li><li><a href="https://blog.zhangjinke.com:11443/121.html">Spark SQL高阶函数（数组&amp;Map）</a></li><li><a href="https://blog.zhangjinke.com:11443/115.html">宝宝记奶APP</a></li></ul>
 
 ## 链接与交流
 
