@@ -16,7 +16,7 @@
 
 <picture><source media="(max-width: 760px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/weekly-activity-mobile-dark-still.svg"><source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="./assets/weekly-activity-mobile-light-still.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/weekly-activity-dark-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/weekly-activity-light-still.svg"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/weekly-activity-mobile-dark.svg"><source media="(max-width: 760px)" srcset="./assets/weekly-activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/weekly-activity-dark.svg"><img src="./assets/weekly-activity-light.svg" alt="近 12 周每周贡献：2026-09-20 2 次；2026-09-27 6 次；2026-10-04 10 次；2026-10-11 24 次；2026-10-18 4 次；2026-10-25 3 次；2026-11-01 4 次；2026-11-08 0 次；2026-11-15 24 次；2026-11-22 41 次；2026-11-29 2 次；2026-12-06 3 次" width="900"></picture>
 
-<sub>截至 2026-12-07 · <a href="https://github.com/users/BigdataZjk/contributions">GitHub 公开贡献日历</a> · <a href="./assets/identity-arcade-dark-still.svg">静态横幅</a> · <a href="./assets/pacman-dark-still.svg">静态贡献图</a></sub>
+<sub>截至 2026-12-08 · <a href="https://github.com/users/BigdataZjk/contributions">GitHub 公开贡献日历</a> · <a href="./assets/identity-arcade-dark-still.svg">静态横幅</a> · <a href="./assets/pacman-dark-still.svg">静态贡献图</a></sub>
 
 ## 精选项目
 
