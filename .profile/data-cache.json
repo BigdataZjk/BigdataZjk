@@ -14,12 +14,12 @@
       }
     },
     "GameReady": {
-      "key": "main@2026-12-06T17:13:29Z",
+      "key": "main@2026-12-17T17:05:24Z",
       "counts": {
-        "Rust": 543214,
-        "HTML": 216020,
-        "JavaScript": 109906,
-        "PowerShell": 7741
+        "Rust": 699695,
+        "HTML": 274927,
+        "JavaScript": 143343,
+        "PowerShell": 8651
       }
     },
     "MilkTrackerAPP": {
@@ -50,7 +50,7 @@
     }
   ],
   "release": {
-    "tag": "v0.1.27",
+    "tag": "v0.1.28",
     "url": "https://github.com/BigdataZjk/GameReady/releases/latest"
   }
 }
