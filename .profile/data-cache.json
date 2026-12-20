@@ -14,11 +14,11 @@
       }
     },
     "GameReady": {
-      "key": "main@2026-12-17T17:05:24Z",
+      "key": "main@2026-12-20T12:15:01Z",
       "counts": {
-        "Rust": 699695,
-        "HTML": 274927,
-        "JavaScript": 143343,
+        "Rust": 761896,
+        "HTML": 300746,
+        "JavaScript": 174375,
         "PowerShell": 8651
       }
     },
@@ -50,7 +50,7 @@
     }
   ],
   "release": {
-    "tag": "v0.1.28",
+    "tag": "v0.1.33",
     "url": "https://github.com/BigdataZjk/GameReady/releases/latest"
   }
 }
